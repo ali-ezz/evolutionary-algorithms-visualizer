@@ -1,59 +1,66 @@
-# Genetic Algorithms in AI – CS212 Course Project
+# genetic-algorithms-ai
 
-This project was developed as part of the Artificial Intelligence module (CS212) at Helwan National University – Faculty of Computer Science and Information Technology. The objective was to implement and analyze Genetic Algorithms (GAs) for solving real-world combinatorial optimization problems.
+A Python GUI application demonstrating genetic algorithms and differential evolution for benchmark optimization.
 
-## 📌 Project Description
+## Badges
 
-Genetic Algorithms are inspired by the process of natural selection. In this project, we focused on solving classic AI-related optimization problems using GAs, such as:
+![License](https://img.shields.io/badge/license-MIT-blue.svg)
+![Language](https://img.shields.io/badge/language-Python-blue.svg)
 
-- Faculty Timetable Scheduling
-- Vehicle Routing Problem (VRP)
-- 0-1 and Unbounded Knapsack Problem
-- Function Optimization (benchmark functions)
+## Overview
 
-Each implementation was developed using Python, and evaluated in terms of performance, convergence, and flexibility.
+This repository implements evolutionary optimization methods and presents results in an interactive Tkinter interface.
 
-## 🧠 AI Concepts Applied
+The application supports:
 
-- **Evolutionary Computing**
-- **Genetic Algorithms**
-- Selection, Crossover, Mutation, and Elitism strategies
-- Optimization heuristics
-- Representation of chromosomes and fitness functions
+- Genetic Algorithm optimization
+- Differential Evolution optimization
+- Benchmark functions including Booth, Matyas, Rosenbrock, Sphere, and Zakharov
+- Visualization of convergence, diversity, and fitness trends
+- Real-time GUI controls for algorithm parameters
 
-## 📊 Report Summary (PDF)
+## Quick start
 
-The accompanying documentation includes:
-- A full explanation of the problem statement.
-- Literature review with academic references (6+).
-- Use-case and block diagrams.
-- Details of datasets (if applicable).
-- Performance evaluation metrics.
-- Charts and plots from experiments.
+```bash
+git clone https://github.com/ali-ezz/Genetic-Algorithms-in-AI.git
+cd Genetic-Algorithms-in-AI
+python3 -m venv .venv
+source .venv/bin/activate
+python3 -m pip install -r requirements.txt
+python3 ProjectGA.py
+```
 
-> 📄 [Documentation Available Separately]
+## Requirements
 
-## 🧪 Tools & Technologies
+- Python 3.11 or newer
+- `numpy`
+- `matplotlib`
+- `tkinter` (standard library GUI toolkit)
 
-- Python 3.x
-- NumPy, Matplotlib
-- Jupyter Notebooks
-- Genetic Algorithm Framework (custom implementation)
-- UML tools for diagrams
+## Usage
 
-## 🧑‍💻 Team Role
+1. Launch the app with `python3 ProjectGA.py`.
+2. Select an optimization algorithm and benchmark function.
+3. Adjust population size, generation count, crossover rate, and mutation or differential weight.
+4. Start the optimization run and review the results, plots, and performance metrics.
 
-All members contributed to every phase of development. My specific role involved:
-- Coding the core genetic algorithm engine.
-- Designing fitness functions.
-- Running and analyzing experiments.
+## File layout
 
-## 📈 Results
+- `ProjectGA.py` — main application code with genetic algorithm and differential evolution implementations.
+- `README.md` — project overview, setup, and usage.
+- `requirements.txt` — Python dependency list.
+- `LICENSE` — project license.
+- `CONTRIBUTING.md` — contributor guide.
+- `CODE_OF_CONDUCT.md` — contributor behavior policy.
+- `SECURITY.md` — vulnerability reporting guidance.
+- `.github/` — GitHub issue, PR templates, and metadata.
+- `CHANGELOG.md` — release notes.
+- `docs/overview.md` — documentation and usage summary.
 
-The solutions successfully optimized complex problems and demonstrated clear convergence patterns. Detailed plots and comparisons are provided in the report.
+## Contribution
 
----
+See `CONTRIBUTING.md` for issue and pull request guidance.
 
 ## License
 
-This repository is part of a university project. Reuse is allowed for educational purposes with proper attribution.
+This project is licensed under the MIT License.
